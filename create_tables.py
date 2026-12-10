@@ -6,4 +6,3 @@ print("Creating missing database tables...")
 Base.metadata.create_all(bind=engine)
 
 print("Database table setup completed!")
-
